@@ -34,3 +34,4 @@
 |---|---|
 | [deep](./experimental/deep/SKILL.md) | Rewrite a prompt into a deeper version of the task, the way a top professional would approach it. |
 | [luolamies](./experimental/luolamies/SKILL.md) | Ultra-compressed Caveman communication mode that keeps full technical accuracy. |
+| [visualize](./experimental/visualize/SKILL.md) | Explain a concept, system, or piece of code with an interactive visualization. |

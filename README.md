@@ -72,6 +72,7 @@ Agent skills following the `SKILL.md` format, grouped by category. See [`skills/
 |---|---|
 | [deep](./skills/experimental/deep/SKILL.md) | Rewrite a prompt into a deeper version of the task, the way a top professional would approach it. |
 | [luolamies](./skills/experimental/luolamies/SKILL.md) | Ultra-compressed Caveman mode that keeps full technical accuracy. |
+| [visualize](./skills/experimental/visualize/SKILL.md) | Explain something with an interactive visualization. |
 
 ## Cursor Rules
 
