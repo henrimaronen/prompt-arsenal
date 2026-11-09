@@ -1,6 +1,7 @@
 ---
 name: code-review-v3
 description: 'Review the changes since a fixed point (commit, branch, tag, or merge-base) along four axes: Standards (does the code follow this repo''s documented coding standards?), Spec (does the code match what the originating issue/spec asked for?), Tests (are the automated tests in the diff good tests?), and Edge cases (what situations did the spec never mention and the implementer never notice?). Runs all four reviews in parallel sub-agents and reports them side by side. Use when the user wants to review a branch, a PR, work-in-progress changes, or asks to "review since X".'
+disable-model-invocation: true
 metadata:
   version: "3"
   credits: "Matt Pocock"

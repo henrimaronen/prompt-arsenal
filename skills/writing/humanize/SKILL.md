@@ -1,6 +1,7 @@
 ---
 name: humanize
 description: Defines human-readable output and how to write it. Use whenever writing text a person will read, such as a summary, a plan, or a report.
+disable-model-invocation: true
 ---
 
 # Human-readable output

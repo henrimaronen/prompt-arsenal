@@ -1,6 +1,7 @@
 ---
 name: to-linear-issues
 description: Break a plan, spec, or PRD into independently-grabbable Linear issues using tracer-bullet vertical slices. Use when user wants to convert a plan into Linear issues, create implementation tickets, or break down work into Linear issues.
+disable-model-invocation: true
 ---
 
 # To Linear Issues

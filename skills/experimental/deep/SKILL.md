@@ -1,6 +1,7 @@
 ---
 name: deep
 description: Turn a prompt into a deeper version of the task, not a bigger one, by asking how a top professional would approach it. Use when the user wants to deepen, sharpen, or rethink a prompt or task.
+disable-model-invocation: true
 metadata:
     credits: Felix Rieseberg
 ---

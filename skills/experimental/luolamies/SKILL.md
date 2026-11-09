@@ -1,6 +1,7 @@
 ---
 name: luolamies
 description: Ultra-compressed Caveman communication mode. Drops articles, filler, and pleasantries while keeping full technical accuracy. Use when the user invokes /luolamies or asks for caveman mode, terse replies, or fewer tokens.
+disable-model-invocation: true
 ---
 
 # Luolamies (Caveman Mode)

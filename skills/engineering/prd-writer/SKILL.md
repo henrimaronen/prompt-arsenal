@@ -1,6 +1,7 @@
 ---
 name: prd-writer
 description: Generate a lean, downloadable Product Requirements Document (PRD) from a feature or product idea. Use this skill whenever the user mentions writing a PRD, product spec, feature doc, requirements doc, or says things like "I want to spec out a feature", "help me document this idea", "write up requirements for X", or "I have a product idea I want to turn into a document". Trigger even for vague or early-stage ideas — the skill will interview the user to extract what's needed. Always prefer this skill over writing a freeform markdown response when the deliverable is a PRD or product spec.
+disable-model-invocation: true
 ---
 
 # PRD Writer Skill

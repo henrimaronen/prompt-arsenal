@@ -1,6 +1,7 @@
 ---
 name: write-tech-doc
 description: Write and improve technical documentation inside a real codebase using the Diátaxis framework's small-step workflow. Read the code and existing docs, classify each piece as tutorial, how-to, reference or explanation, find content in the wrong mode at the sentence level, and ship one verified improvement at a time. Use this whenever the user asks to document code, add or update docs for a feature, clean up or reorganise a docs folder, fix confusing docs, audit documentation, or write a README section, guide or reference page in a repository.
+disable-model-invocation: true
 ---
 
 # Write tech doc

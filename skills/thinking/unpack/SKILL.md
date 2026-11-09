@@ -1,6 +1,7 @@
 ---
 name: unpack
 description: Give the user just enough context to answer a question Claude just asked them. Use when the user invokes /unpack, says they can't answer yet, "not sure", "what does that mean in practice", or replies to a multiple-choice question with confusion.
+disable-model-invocation: true
 metadata:
   version: "0.1"
 ---

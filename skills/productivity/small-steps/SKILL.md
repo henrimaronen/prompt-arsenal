@@ -1,6 +1,7 @@
 ---
 name: small-steps
 description: Break a project into many small, ordered steps, each under 30 minutes with a clear done-check, tracked in a checkbox artifact. Use when the user wants to plan a project in small steps, break work down, or split a stalled step.
+disable-model-invocation: true
 ---
 
 # Small Steps

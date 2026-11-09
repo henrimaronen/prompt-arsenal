@@ -1,6 +1,7 @@
 ---
 name: tradeoffs
 description: Surface hidden costs, blind spots, and tradeoffs in technical decisions. Skill is used mid-conversation and needs to evaluate a technical decision, architecture choices, technology selection, implementation approaches, database design, infrastructure decisions, API design, etc. Even if the user seems to have already made up their mind, use this skill to stress-test their reasoning. The goal is to counter default effect, side-effect blindness, absence blindness, and other common decision-making biases that engineers fall into.
+disable-model-invocation: true
 ---
 
 # Tradeoffs Skill
