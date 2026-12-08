@@ -5,6 +5,7 @@
 | Skill | Description |
 |---|---|
 | [code-review](./engineering/code-review/SKILL.md) | Review changes for standards, spec, tests, and edge cases in parallel. |
+| [naming-review](./engineering/naming-review/SKILL.md) | Check identifier names against Ousterhout's naming rules and propose concrete renames. |
 | [prd-writer](./engineering/prd-writer/SKILL.md) | Generate a lean, downloadable PRD from a feature or product idea. |
 | [to-linear-issues](./engineering/to-linear-issues/SKILL.md) | Break a plan, spec, or PRD into independently-grabbable Linear issues. |
 | [write-tech-doc](./engineering/write-tech-doc/SKILL.md) | Write and improve technical docs with the Diátaxis framework: tutorials, how-to guides, reference and explanation, shipped as small verified steps. |

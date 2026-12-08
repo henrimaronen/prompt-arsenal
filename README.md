@@ -43,6 +43,7 @@ Agent skills following the `SKILL.md` format, grouped by category. See [`skills/
 | Skill | Description |
 |---|---|
 | [code-review](./skills/engineering/code-review/SKILL.md) | Review changes for standards, spec, tests, and edge cases in parallel. |
+| [naming-review](./skills/engineering/naming-review/SKILL.md) | Check identifier names against Ousterhout's naming rules and propose concrete renames. |
 | [prd-writer](./skills/engineering/prd-writer/SKILL.md) | Generate a lean, downloadable PRD from a feature or product idea. |
 | [to-linear-issues](./skills/engineering/to-linear-issues/SKILL.md) | Break a plan, spec, or PRD into independently-grabbable Linear issues. |
 | [write-tech-doc](./skills/engineering/write-tech-doc/SKILL.md) | Write and improve technical docs with the Diátaxis framework. |
